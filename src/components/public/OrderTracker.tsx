@@ -61,7 +61,7 @@ export function OrderTracker({ id }: { id?: string | undefined }) {
                 {stage === 3 && <PartyPopper className="track-pop size-14 text-primary" />}
               </div>
               <h2 className="font-display text-2xl font-bold">{["We got your order!", "Your order is being prepared", order.order_type === "Delivery" ? "Your food is on the way!" : "Your order is ready", "Delivered. Enjoy your meal!"][stage]}</h2>
-              <p className="mt-1 text-sm text-muted-foreground">{["The kitchen is starting now.", order.order_type === "Delivery" ? "Our chef is cooking it fresh. It will leave with a rider once it is ready." : "Our chef is cooking it fresh in the oven.", order.rider ? `Rider ${order.rider} is coming. Arriving in about 5 to 7 minutes.` : "Arriving in about 5 to 7 minutes.", "Thank you for choosing Mimi’s Pizza."][stage]}</p>
+              <p className="mt-1 text-sm text-muted-foreground">{["The kitchen is starting now.", order.order_type === "Delivery" ? "Our chef is cooking it fresh. It will leave with a rider once it is ready." : "Our chef is cooking it fresh in the oven.", order.rider ? "Your rider is coming. Arriving in about 5 to 7 minutes." : "Arriving in about 5 to 7 minutes.", "Thank you for choosing Mimi’s Pizza."][stage]}</p>
             </div>
             <ol className="p-6">
               {steps.map((s, i) => {

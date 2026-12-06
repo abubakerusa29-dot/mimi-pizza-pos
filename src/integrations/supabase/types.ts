@@ -21,7 +21,7 @@ export type Database = {
           created_at: string
           dispatched_at: string | null
           id: string
-          lines: Json
+          lines: NonNullable<Json>
           order_no: number
           order_type: string
           phone: string
@@ -29,13 +29,14 @@ export type Database = {
           status: string | null
           table_no: string
         }
+        ComputedFields: never
         Insert: {
           address?: string
           area?: string | null
           created_at?: string
           dispatched_at?: string | null
           id?: string
-          lines?: Json
+          lines?: NonNullable<Json>
           order_no: number
           order_type?: string
           phone?: string
@@ -49,7 +50,7 @@ export type Database = {
           created_at?: string
           dispatched_at?: string | null
           id?: string
-          lines?: Json
+          lines?: NonNullable<Json>
           order_no?: number
           order_type?: string
           phone?: string
@@ -67,6 +68,7 @@ export type Database = {
           pin_hash: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           failed_attempts?: number
           id?: number
@@ -85,27 +87,28 @@ export type Database = {
       }
       pos_settings: {
         Row: {
-          areas: Json
+          areas: NonNullable<Json>
           id: number
-          menu_overrides: Json
-          restaurant: Json
-          riders: Json
+          menu_overrides: NonNullable<Json>
+          restaurant: NonNullable<Json>
+          riders: NonNullable<Json>
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
-          areas?: Json
+          areas?: NonNullable<Json>
           id?: number
-          menu_overrides?: Json
-          restaurant?: Json
-          riders?: Json
+          menu_overrides?: NonNullable<Json>
+          restaurant?: NonNullable<Json>
+          riders?: NonNullable<Json>
           updated_at?: string
         }
         Update: {
-          areas?: Json
+          areas?: NonNullable<Json>
           id?: number
-          menu_overrides?: Json
-          restaurant?: Json
-          riders?: Json
+          menu_overrides?: NonNullable<Json>
+          restaurant?: NonNullable<Json>
+          riders?: NonNullable<Json>
           updated_at?: string
         }
         Relationships: []
@@ -118,6 +121,7 @@ export type Database = {
           kind: string
           label: string
         }
+        ComputedFields: never
         Insert: {
           amount?: number
           created_at?: string
@@ -148,6 +152,7 @@ export type Database = {
           service: string
           starred: boolean
         }
+        ComputedFields: never
         Insert: {
           comment: string
           created_at?: string
@@ -182,6 +187,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -206,9 +212,9 @@ export type Database = {
         }
         Returns: boolean
       }
-      public_menu_overrides: { Args: never; Returns: Json }
+      public_menu_overrides: { Args: Record<PropertyKey, never>; Returns: Json }
       public_reviews: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           comment: string
           created_at: string
@@ -221,7 +227,7 @@ export type Database = {
           verified: boolean
         }[]
       }
-      reset_all_data: { Args: never; Returns: undefined }
+      reset_all_data: { Args: Record<PropertyKey, never>; Returns: undefined }
       track_order: {
         Args: { _order_no: number }
         Returns: {

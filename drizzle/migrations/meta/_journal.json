@@ -64,6 +64,13 @@
       "when": 1795520932508,
       "tag": "0008_owner_only_settings",
       "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1796517111030,
+      "tag": "0009_tighten_reviews_invoices_tracking",
+      "breakpoints": true
     }
   ]
 }
