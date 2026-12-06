@@ -1,4 +1,4 @@
-import { MapPin, Clock, Phone, MessageCircle, Bike, Code2 } from "lucide-react";
+import { MapPin, Clock, Phone, MessageCircle, Bike } from "lucide-react";
 import badge from "@/assets/mimis-primary-logo.png.asset.json";
 import { restaurantInfo } from "@/data/menuData";
 import { CALL_NUMBER, MAPS_URL, whatsappLink } from "@/data/publicSite";
@@ -36,8 +36,8 @@ export function PublicFooter() {
       <div className="border-t border-background/15 px-4 py-5 text-sm">
         <div className="mx-auto flex max-w-6xl flex-col items-center gap-3 sm:grid sm:grid-cols-3">
           <p className="opacity-70 sm:justify-self-start">© {new Date().getFullYear()} Mimi’s Pizza Lalamusa</p>
-          <a href={softwareCredit.website} target="_blank" rel="noopener" aria-label="Developer" className="inline-flex items-center gap-2 justify-self-center rounded-full bg-blue-600/15 px-3 py-1.5 font-semibold text-blue-400 ring-1 ring-blue-500/40 transition hover:bg-blue-600 hover:text-white">
-            Developer <Code2 className="size-4" /><span className="sr-only">{softwareCredit.name}</span>
+          <a href={softwareCredit.website} target="_blank" rel="noopener" className="justify-self-center opacity-70 transition-colors hover:text-blue-400 hover:opacity-100">
+            Website &amp; POS by EcomBuilder
           </a>
           <span className="hidden sm:block" />
         </div>
